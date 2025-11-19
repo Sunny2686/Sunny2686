@@ -1,5 +1,5 @@
-# 👋 Hi, I'm **Ravi Shekhar**
-### 🚀 Senior Front-End Developer | Angular Expert | UI Engineering Specialist
+# Hi, I'm **Ravi Shekhar**
+### Senior Front-End Developer | Angular Expert | UI Engineering Specialist
 
 With 8+ years of experience building high-performance, scalable, and visually engaging web applications, I specialize in **Front-End Architecture**, **Performance Optimization**, and **Enterprise-Grade UI Development**.
 
@@ -7,7 +7,7 @@ I’ve worked across domains like *Fintech, E-commerce, Accessibility (WCAG), an
 
 ---
 
-## 🔧 Tech Stack & Tools
+## Tech Stack & Tools
 
 | **Frontend** | JavaScript (ES6+), Angular (6–17), RxJS, HTML5, CSS3, SCSS, Tailwind, Bootstrap, Angular Material |
 |--------------|--------------------------------------------------------------------------------------------------|
@@ -18,7 +18,7 @@ I’ve worked across domains like *Fintech, E-commerce, Accessibility (WCAG), an
 
 ---
 
-## 💼 Professional Highlights
+## Professional Highlights
 
 - Led front-end modernization and accessibility upgrade (WCAG) for enterprise apps at **S&P Global**.
 - Migrated large-scale web platforms from **Angular 8 to Angular 17** at **Amway**, boosting performance and responsiveness.
@@ -30,7 +30,7 @@ I’ve worked across domains like *Fintech, E-commerce, Accessibility (WCAG), an
 
 ---
 
-## 📈 What I Offer
+## What I Offer
 
 ✔ Front-End Architecture & Scalability  
 ✔ UI/UX Optimization & Performance Tuning  
@@ -40,7 +40,7 @@ I’ve worked across domains like *Fintech, E-commerce, Accessibility (WCAG), an
 
 ---
 
-## 🧠 Core Soft Skills
+## Core Soft Skills
 
 - Strategic Thinking  
 - Global Collaboration  
@@ -50,7 +50,7 @@ I’ve worked across domains like *Fintech, E-commerce, Accessibility (WCAG), an
 
 ---
 
-## 🏢 Work History
+## Work History
 
 | Company | Role | Period |
 |--------|------|--------|
@@ -63,27 +63,27 @@ I’ve worked across domains like *Fintech, E-commerce, Accessibility (WCAG), an
 
 ---
 
-## 📚 Education
+## Education
 
 **B.Tech in Information Technology**  
 Narula Institute of Technology (Kolkata)
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 📍 South Delhi  
 📞 +91-9717252510  
 📧 sunnykumar26sunnykumar@gmail.com  
 
 🔗 **Links**  
-- 💼 LinkedIn: [linkedin.com/in/ravi-shekhar-a913b1187](https://linkedin.com/in/ravi-shekhar-a913b1187)  
-- 🧑‍💻 GitHub: [github.com/Sunny2686](https://github.com/Sunny2686)  
-- 🏆 StackOverflow: [stackoverflow.com/users/14911906/ravi-shekhar](https://stackoverflow.com/users/14911906/ravi-shekhar)
+- LinkedIn: [linkedin.com/in/ravi-shekhar-a913b1187](https://linkedin.com/in/ravi-shekhar-a913b1187)  
+- GitHub: [github.com/Sunny2686](https://github.com/Sunny2686)  
+- StackOverflow: [stackoverflow.com/users/14911906/ravi-shekhar](https://stackoverflow.com/users/14911906/ravi-shekhar)
 
 ---
 
-### 🌟 Current Focus
+### Current Focus
 - Modernizing enterprise Angular applications  
 - Implementing WCAG accessibility best practices  
 - Building reusable UI component libraries  
@@ -91,7 +91,7 @@ Narula Institute of Technology (Kolkata)
 
 ---
 
-### 💬 Quote
+### Quote
 > _“Great interfaces don’t just look good, they perform flawlessly and scale without friction.”_
 
 ---
